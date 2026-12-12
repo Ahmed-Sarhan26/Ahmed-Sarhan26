@@ -13,11 +13,11 @@ I'm a university student focused on mobile development with Flutter. My goal by 
 This is what I'm working through, step by step. I check things off only after I've used them in a real project.
 
 ### 1. Dart Foundations
-- [ ] Dart basics: variables, data types, operators, control flow, functions
-- [ ] Object-Oriented Programming (OOP) in Dart
-- [ ] Null Safety
-- [ ] Collections, generics, and error handling
-- [ ] Asynchronous Dart: `Future`, `async / await`, and `Stream`
+- [x] Dart basics: variables, data types, operators, control flow, functions
+- [x] Object-Oriented Programming (OOP) in Dart
+- [x] Null Safety
+- [x] Collections, generics, and error handling
+- [x] Asynchronous Dart: `Future`, `async / await`, and `Stream`
 
 ### 2. Flutter & UI
 - [ ] Flutter setup and project structure
