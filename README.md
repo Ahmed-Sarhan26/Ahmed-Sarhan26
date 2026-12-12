@@ -4,7 +4,7 @@
 
 I'm a university student focused on mobile development with Flutter. My goal by graduation is to be ready as a **Junior Flutter Developer** — not by collecting certificates, but by building real projects, writing clean code, and learning each topic by using it.
 
-> Currently learning Flutter following a structured roadmap, inspired by Wael Abo Hamza's Arabic Flutter courses on YouTube.
+
 
 ---
 
