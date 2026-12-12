@@ -4,7 +4,7 @@
 
 I'm a university student focused on mobile development with Flutter. My goal by graduation is to be ready as a **Junior Flutter Developer** — not by collecting certificates, but by building real projects, writing clean code, and learning each topic by using it.
 
-
+> Currently learning Flutter following a structured roadmap, inspired by Wael Abo Hamza's Arabic Flutter courses on YouTube.
 
 ---
 
@@ -64,24 +64,40 @@ This is what I'm working through, step by step. I check things off only after I'
 
 ## 🚀 Projects
 
-### University Student Portal
-A static university portal website built with HTML and CSS — Home, About, University Life & Courses, and Contact pages, with one shared stylesheet and a focus on semantic HTML (`section` vs. `article` vs. `div`).
-
-**Tech:** HTML5 · CSS3
-
-### Travel Guide App
-A travel guide prototype with login, destination search and filtering, destination details, a trip-plan form, and an admin view. Designed with a full UML set — Use Case, Sequence, Activity, Class, Object, and Misuse Case diagrams — all following one scenario.
-
-**Tech:** HTML5 · CSS3 · UML
-
-### AI — Standing Broad Jump Prediction
+### [AI — Standing Broad Jump Prediction](https://github.com/Ahmed-Sarhan26/Broad-Jump-Prediction-AI)
 A machine-learning notebook that predicts standing broad jump distance from body-performance data (13,393 rows). Compared Linear, Ridge, Lasso, Random Forest, Gradient Boosting, and Histogram Gradient Boosting with cross-validation and tuning.
 
 **Best model:** Tuned Gradient Boosting — Test RMSE 17.69 cm · MAE 13.61 cm · R² 0.808
 
 **Tech:** Python · pandas · scikit-learn · Jupyter / Colab
 
+### [Student Registration System](https://github.com/Ahmed-Sarhan26/Student-Registration-System)
+A desktop student registration system with a database backend — managing students, courses, and enrollments through a graphical interface.
+
+**Tech:** Python · Tkinter · SQL Server
+
+### [Numerical Methods Solver](https://github.com/Ahmed-Sarhan26/Numerical-Methods-Solver)
+A solver for numerical methods including Bisection, Newton, and Gauss elimination, built to work through the algorithms step by step.
+
+**Tech:** JavaScript · Algorithms
+
+### [E-Commerce Final Project](https://github.com/Ahmed-Sarhan26/Final-Project)
+An e-commerce store front end with product browsing and cart state management.
+
+**Tech:** React · Redux · Tailwind CSS
+
+### [Travel Guide App](https://github.com/Ahmed-Sarhan26/TravelGuideApp_Site)
+A travel guide prototype with login, destination search and filtering, destination details, a trip-plan form, and an admin view. Designed with a full UML set — Use Case, Sequence, Activity, Class, Object, and Misuse Case diagrams — all following one scenario.
+
+**Tech:** HTML5 · CSS3 · UML
+
+### [University Student Portal](https://github.com/Ahmed-Sarhan26/University_Student_Portal_Project)
+A static university portal website built with HTML and CSS — Home, About, University Life & Courses, and Contact pages, with one shared stylesheet and a focus on semantic HTML (`section` vs. `article` vs. `div`).
+
+**Tech:** HTML5 · CSS3
+
 ### Coming Next
+- A complete Flutter project combining Dart foundations and Flutter UI, planned for the January break.
 - **Trix Complex** — an offline Flutter card game against three bots, built to learn game logic, state management, and clean architecture properly.
 - **AI Study Assistant** — an idea I'm validating with classmates: upload lecture slides, get an Arabic summary, key points, and exam-style questions.
 
